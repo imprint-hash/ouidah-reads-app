@@ -47,7 +47,7 @@ The librarian sees who has each book in the admin, under Loans.
 
 ## 2. Video of the app working
 
-I uploaded the video through the class submission form.
+[Watch the demo video](https://drive.google.com/file/d/1AUNNKyyeiLEDE7NZ0-eB9MJHbtq-F8GK/view?usp=sharing)
 
 ## 3. AI prompts I used
 
