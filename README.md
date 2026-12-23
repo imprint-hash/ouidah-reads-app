@@ -52,7 +52,6 @@ VIDEO LINK GOES HERE
 
 I used Claude as a tutor while building this. I asked it to:
 
-- walk me through the assessment one step at a time
 - show me a template for the Member model and explain what each line means
 - explain things I didn't understand, like why we test the borrow rule in the browser console
 - help me fix bugs and get moving again when I was stuck, like the IndentationError in `views.py`
