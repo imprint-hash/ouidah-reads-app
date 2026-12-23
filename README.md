@@ -56,6 +56,11 @@ I used Claude as a tutor while building this. I asked it to:
 - explain things I didn't understand, like why we test the borrow rule in the browser console
 - help me fix bugs and get moving again when I was stuck, like the IndentationError in `views.py`
 
+Some of my actual prompts:
+
+- "give me a template on what it should look like"
+- "why am i adding this tho"
+
 Claude gave me the code for each step, including the test. I ran it and tested it myself.
 
 ## 4. What AI got wrong and what I changed
