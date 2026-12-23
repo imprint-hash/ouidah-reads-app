@@ -48,12 +48,23 @@ The librarian sees who has each book in the admin, under Loans.
 
 VIDEO LINK GOES HERE
 
-## 3. What AI got wrong and what I changed
+## 3. AI prompts I used
+
+I used Claude as a tutor while building this. I asked it to:
+
+- walk me through the assessment one step at a time
+- show me a template for the Member model and explain what each line means
+- explain things I didn't understand, like why we test the borrow rule in the browser console
+- help me fix bugs and get moving again when I was stuck, like the IndentationError in `views.py`
+
+Claude gave me the code for each step, including the test. I ran it and tested it myself.
+
+## 4. What AI got wrong and what I changed
 
 - **It didn't tell me to clear the file first.** When we added the borrow rule, it said to make `views.py` look like the new code. I pasted it under the old code, so I had two `book_list` functions and an IndentationError. I deleted the old copy and the extra space.
 - **It gave me a rule that wasn't always true.** It said "refused to connect" means Django is off. Later I got the same message because a space before `import json` was stopping Django from starting. I removed the space and it worked. Now I check the terminal first.
 
-## 4. Open questions for the librarian
+## 5. Open questions for the librarian
 
 I did not build these because they were not asked for.
 
