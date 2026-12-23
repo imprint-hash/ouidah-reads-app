@@ -1,0 +1,72 @@
+[
+  {
+    "model": "library.member",
+    "pk": 1,
+    "fields": {
+      "name": "Ada Obi",
+      "email": "ada@example.com"
+    }
+  },
+  {
+    "model": "library.member",
+    "pk": 2,
+    "fields": {
+      "name": "Tunde Bello",
+      "email": "tunde@example.com"
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 1,
+    "fields": {
+      "title": "Things Fall Apart",
+      "author": "Chinua Achebe",
+      "available": true
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 2,
+    "fields": {
+      "title": "Half of a Yellow Sun",
+      "author": "Chimamanda Ngozi Adichie",
+      "available": true
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 3,
+    "fields": {
+      "title": "So Long a Letter",
+      "author": "Mariama Bâ",
+      "available": true
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 4,
+    "fields": {
+      "title": "The Joys of Motherhood",
+      "author": "Buchi Emecheta",
+      "available": true
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 5,
+    "fields": {
+      "title": "Purple Hibiscus",
+      "author": "Chimamanda Ngozi Adichie",
+      "available": false
+    }
+  },
+  {
+    "model": "library.loan",
+    "pk": 1,
+    "fields": {
+      "member": 2,
+      "book": 5,
+      "borrowed_at": "2026-12-22T20:00:00Z"
+    }
+  }
+]

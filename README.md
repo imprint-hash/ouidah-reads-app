@@ -16,13 +16,14 @@ python3 -m venv venv
 source venv/bin/activate
 pip install django==5.2.20 django-cors-headers==4.9.0
 python3 manage.py migrate
+python3 manage.py loaddata sample_data
 python3 manage.py createsuperuser
 python3 manage.py runserver
 ```
 
 On Windows, use `venv\Scripts\activate` instead of the `source` line.
 
-The database is not on GitHub, so it starts empty. Log in at http://localhost:8000/admin and add two members and some books. The app borrows as member number 1, so add at least one member before you try the Borrow button.
+The database is not on GitHub, so it starts empty. The `loaddata` line adds 2 members, 5 books and 1 loan to a new database. The app borrows as member number 1, Ada Obi. The librarian can add more books and members at http://localhost:8000/admin.
 
 **Frontend (terminal 2)**
 
